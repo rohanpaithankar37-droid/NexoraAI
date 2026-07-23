@@ -1,0 +1,16 @@
+Customer_ID,Customer_Name,Total_Spend,Purchase_Frequency,Recency_Days,Age,Gender,Preferred_Category,Loyalty_Score
+CUST-001,Alice Smith,4500.50,15,3,34,Female,Electronics,9.2
+CUST-002,Bob Johnson,320.00,2,45,28,Male,Apparel,3.1
+CUST-003,Charlie Davis,1250.75,8,12,45,Male,Home & Kitchen,6.8
+CUST-004,Diana Evans,8900.00,24,1,52,Female,Electronics,9.8
+CUST-005,Ethan Brown,150.25,1,90,23,Male,Beauty,2.0
+CUST-006,Fiona Wilson,2100.00,10,7,31,Female,Apparel,7.5
+CUST-007,George Miller,5600.80,18,4,39,Male,Electronics,8.9
+CUST-008,Hannah Taylor,780.00,4,22,41,Female,Home & Kitchen,5.4
+CUST-009,Ian Anderson,95.00,1,120,19,Male,Beauty,1.5
+CUST-010,Julia Thomas,11200.00,32,2,48,Female,Electronics,9.9
+CUST-011,Kevin Jackson,1850.00,9,15,33,Male,Apparel,7.2
+CUST-012,Laura White,3100.50,12,6,37,Female,Home & Kitchen,8.1
+CUST-013,Michael Harris,7400.00,21,5,29,Male,Electronics,9.4
+CUST-014,Nina Martin,420.00,3,35,26,Female,Beauty,4.0
+CUST-015,Oscar Thompson,2600.00,11,9,30,Male,Apparel,7.8

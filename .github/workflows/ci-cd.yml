@@ -1,0 +1,45 @@
+name: NexoraAI CI/CD DevOps Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Code Repository
+      uses: actions/checkout@v3
+
+    # Frontend checks
+    - name: Setup Node.js Environment
+      uses: actions/setup-node@v3
+      with:
+        node-version: 18
+
+    - name: Install Frontend Dependencies
+      run: |
+        cd frontend
+        npm install
+
+    - name: Compile Vite Production Bundles
+      run: |
+        cd frontend
+        npm run build
+
+    # Backend checks
+    - name: Install Backend Dependencies
+      run: |
+        cd backend
+        npm install
+
+    # Docker Build checks
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v2
+
+    - name: Build Docker Express Backend Image
+      run: |
+        docker build -t nexoraai/backend:latest ./backend --dry-run
